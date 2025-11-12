@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interativo</title>
+    <!-- link corrigido para o arquivo CSS existente -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Container principal que centraliza o quiz na página -->
+    <div class="container">
+        <!-- Área principal do quiz: pergunta, opções, timer e botão -->
+        <div id="quiz">
+            <!-- Título do quiz -->
+            <h1>Quiz Interativo</h1>
+            <!-- Status: número da questão atual e exibição rápida da pontuação -->
+            <div id="status">
+                <div id="q-number">Questão 1 / 1</div>
+                <div id="score-display">Pontuação: 0</div>
+            </div>
+
+            <!-- Barra de progresso visual abaixo do status -->
+            <div id="progress-wrap">
+                <div id="progress-bar"><div id="progress-fill" style="width:0%"></div></div>
+            </div>
+
+            <!-- Temporizador por questão (texto atualizado pelo script) -->
+            <div id="timer">01:00</div>
+            <!-- Barra visual do timer (preenchimento conforme tempo decresce) -->
+            <div id="timer-bar"><div id="timer-bar-fill" style="width:100%"></div></div>
+
+            <!-- Enunciado da questão (preenchido dinamicamente) -->
+            <div id="question"></div>
+            <!-- Container das opções de resposta (criado dinamicamente) -->
+            <div id="choices"></div>
+            <!-- Feedback (correto/errado) mostrado após a resposta -->
+            <div id="feedback" class="hide"></div>
+            <!-- Botão para confirmar a seleção atual -->
+            <button id="submit">Confirmar Resposta</button>
+        </div>
+        <!-- Tela de resultados que aparece ao final do quiz -->
+        <div id="results" class="hide">
+            <h2>Resultados</h2>
+            <!-- Pontuação final -->
+            <p>Sua pontuação: <span id="score"></span></p>
+
+            <!-- Estatísticas sumarizadas -->
+            <div id="stats" class="stats-grid"></div>
+
+            <!-- Detalhes por questão (qual errou, qual acertou) -->
+            <div id="details"></div>
+            <!-- Botão para reiniciar o quiz do começo -->
+            <button id="restart">Recomeçar Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
